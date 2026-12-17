@@ -1,0 +1,63 @@
+{
+  "schema_version": "4.0",
+  "slug": "podcast-sponsor-roi-live-panel",
+  "name": "Podcast Sponsor ROI Live Panel",
+  "platform": "chrome_extension",
+  "niche": "Chrome Web Store (Manifest V3 Side Panel) • Podcast Sponsorship Profit Simulator",
+  "pitch_summary": "Turn a $500 sponsorship into $2,500 net profit in 30 days – see the exact ROI in 10 seconds without any login or API key.",
+  "price_display": "$29/mo",
+  "actions": [
+    "calculate_roi",
+    "save_simulation",
+    "fetch_weekly_trends"
+  ],
+  "sample_payload": {
+    "sponsorship_fee": 500,
+    "avg_listeners": 12000,
+    "cpm": 25,
+    "conversion_rate": 2.5,
+    "avg_order_value": 45,
+    "tax_rate": 15
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/podcast-sponsor-roi-live-panel/checkout.php?plan=Pro&amount=49.0&currency=usd",
+  "value_hook": "Get your podcast sponsorship profit forecast in 10 seconds – zero sign‑up, zero API key.",
+  "aha_metric_label": "Projected Net Profit / Episode",
+  "free_tier_limit": "5 simulations free per week",
+  "paywall_trigger": "After the 5th simulation, open PIX/Stripe upgrade modal",
+  "pricing_anchor_roi": "Just $29/mo prevents >$1,200 of missed sponsorship profit each month",
+  "faq_items": [
+    {
+      "question": "How does the calculator estimate conversions?",
+      "answer": "It multiplies your average listeners by the conversion rate you set, then applies your average order value and subtracts taxes and the sponsorship fee."
+    },
+    {
+      "question": "Do I need to connect any accounts?",
+      "answer": "No. All inputs are manual, so you can start instantly without OAuth or API keys."
+    },
+    {
+      "question": "Can I track my real earnings over time?",
+      "answer": "Yes. The side‑panel stores each simulation and shows weekly trends in the dashboard after you upgrade."
+    },
+    {
+      "question": "Is the tool compliant with Brazilian tax rules?",
+      "answer": "The calculator applies a configurable tax rate (ICMS, ISS, etc.) so you can match your local legislation."
+    }
+  ],
+  "seo_keywords": [
+    "podcast sponsorship calculator",
+    "podcast ad ROI estimator",
+    "how much profit from podcast ads",
+    "podcast sponsor revenue forecast",
+    "podcast advertising profit tool"
+  ],
+  "whatsapp_share_text": "Acabei de descobrir que meu patrocínio de podcast pode gerar R$2.500 de lucro por episódio em 10 segundos! Testa aí no Podcast Sponsor ROI Live Panel e vê o teu número. 🚀",
+  "critic_score": 83,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 18,
+    "instant_aha_no_friction": 20,
+    "organic_seo_whatsapp_viral": 15,
+    "daily_weekly_retention": 10,
+    "low_marketplace_gatekeeping": 20
+  }
+}
